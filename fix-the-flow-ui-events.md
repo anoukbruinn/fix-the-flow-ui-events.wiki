@@ -1,7 +1,7 @@
 
 
-## Analyseren
-## Ontwerpen
-## Bouwen
+## Analyseren 👀
+## Ontwerpen📝
+## Bouwen🛠
 ## Integreren
-## Testen
+## Testen🔥
